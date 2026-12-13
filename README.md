@@ -2,11 +2,11 @@
 
 ## Community challenge prototype
 
-Tales of Al Dhafra is a community storytelling platform connected to a comic-book series and short animated films. It invites young readers, writers, illustrators, animators, schools and families to help create stories about Al Dhafra's places, heritage and people.
+Tales of Al Dhafra is a community storytelling platform connected to a comic-book series, stories and short animated films. It invites young readers, writers, illustrators, animators, schools and families to help create stories about Al Dhafra's places, heritage and people.
 
 The project supports the Tatweer Community challenge by:
 
-- giving young people a role as readers, artists, storytellers and creators;
+- giving people a role as readers, artists, storytellers and creators;
 - sharing Al Dhafra's culture in a memorable format;
 - connecting visitors with places and experiences beyond the festival grounds;
 - giving local creative talent a visible platform; and
@@ -16,16 +16,14 @@ The project supports the Tatweer Community challenge by:
 
 - Responsive landing page with a playful visual identity
 - Project explanation and community roles
-- Al Dhafra places and heritage section
-- First-film placeholder for the demonstration video
+- Al Dhafra stories and moments submission
 - Story submission form accepting Word and PDF files
-- Mobile navigation and accessible form labels
+- Mobile navigation and accessible links
 
 ## Plan through 15 December
 
 1. Publish this website prototype on GitHub Pages.
-2. Add the first sample comic page and short demonstration video.
-3. Replace the form placeholder with a live submission endpoint.
-4. Test the form with a parent, teacher or adult volunteer.
-5. Ask a small group of Al Dhafra young readers and creators for feedback.
-6. Record early evidence: contributors, submissions, feedback, video views and school/community interest.
+2. Add the first sample comic page.
+3. Test the form with a parent, teacher or adult volunteer.
+4. Ask a small group of Al Dhafra young readers and creators for feedback.
+5. Record early evidence: contributors, submissions, feedback, video views and school/community interest.
