@@ -21,9 +21,8 @@ Visitors can submit a family memory, traditional tale, story about a special pla
 The current working core allows users to:
 
 - Explore Al Dhafra through stories and visual content.
-- Read the featured comic, *Explore with Fatima and Zayed: Abu Dhabi, Al Dhafra Region*.
-- Learn about the region’s culture, traditions, nature and attractions.
-- Discover different participation roles, including reader and illustrator.
+- Read the featured/sample comic, *Explore with Fatima and Zayed: Abu Dhabi, Al Dhafra Region*.
+- Discover different participation roles, including reader, illustrator, and animator.
 - Submit their own ideas through the linked Google Form.
 - Follow how community contributions could become future comics, illustrations or short animations.
 
@@ -33,6 +32,9 @@ The project aims to bring together local readers, storytellers and creative cont
 
 The website was tested by people with different backgrounds and relationships to the topic.
 
+## Feedback sheet
+
+[Feedback Sheet] (https://docs.google.com/spreadsheets/d/1x0vsT3P5sPjzRPw2kw1o_8KAzoGbeD-C5tQIhbwqsuw/edit?usp=sharing)
 - **Community volunteer:** Understood that the website encourages people to visit Al Dhafra and completed the main journey. Suggested adding videos of locations visitors can explore.
 
 - **Reader:** Understood that submitted stories could become comics or illustrations. Enjoyed the featured comic but recommended less text, better spacing and more polished animation.
