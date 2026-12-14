@@ -34,7 +34,7 @@ The website was tested by people with different backgrounds and relationships to
 
 ## Feedback sheet
 
-[Feedback Sheet] (https://docs.google.com/spreadsheets/d/1x0vsT3P5sPjzRPw2kw1o_8KAzoGbeD-C5tQIhbwqsuw/edit?usp=sharing)
+[Feedback Sheet](https://docs.google.com/spreadsheets/d/1x0vsT3P5sPjzRPw2kw1o_8KAzoGbeD-C5tQIhbwqsuw/edit?usp=sharing)
 - **Community volunteer:** Understood that the website encourages people to visit Al Dhafra and completed the main journey. Suggested adding videos of locations visitors can explore.
 
 - **Reader:** Understood that submitted stories could become comics or illustrations. Enjoyed the featured comic but recommended less text, better spacing and more polished animation.
