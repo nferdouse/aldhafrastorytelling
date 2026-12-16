@@ -25,5 +25,4 @@ The project supports the Tatweer Community challenge by:
 1. Publish this website prototype on GitHub Pages.
 2. Add the first sample comic page.
 3. Test the form with a parent, teacher or adult volunteer.
-4. Ask a small group of Al Dhafra young readers and creators for feedback.
-5. Record early evidence: contributors, submissions, feedback, video views and school/community interest.
+4. Record early evidence: contributors, submissions, feedback, video views and school/community interest.
