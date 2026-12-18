@@ -1,4 +1,4 @@
-# Tales of Al Dhafra — MVP
+# Tales of Al Dhafra - MVP
 
 Tales of Al Dhafra is a community storytelling project that connects readers and writers with local illustrators and animators. Together, they can turn stories, memories and ideas from Al Dhafra into comics and short animations that help visitors discover the region through local voices. 
 Storytelling is the oldest way we can relive older generations and now with technological advancements, we can create animations and illustrations brining everything to life.
