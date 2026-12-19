@@ -29,6 +29,7 @@ We built a mobile-friendly, no-code website prototype using Canva and Google For
 - [Story submission form](https://docs.google.com/forms/d/e/1FAIpQLSfJgk_ApxXL5CXD69gLdgT5iRFjmlMC5FUXW3793qM7ZusSeg/viewform?usp=header)
 - [Collaborator interest form](https://docs.google.com/forms/d/e/1FAIpQLSePeRqA2BdSy0NU0IPFmIVnMVgst82NpHZ5F4BHddDwQKoSZA/viewform?usp=header)
 - [Sample comic: Explore with Fatima and Zayed](https://talesofaldhafra.my.canva.site/explore-with-fatima-zayed)
+- [Social Media- Instagram link](https://www.instagram.com/talesofaldhafra?fqnt=MTRocHhya2hjNm45Yw%3D%3D&utm_source=qr)
 
 ## How it works
 
@@ -36,6 +37,7 @@ We built a mobile-friendly, no-code website prototype using Canva and Google For
 2. Illustrators and animators help develop the idea into comic artwork or a short animation.
 3. The community helps share the finished story.
 4. Visitors discover the real places, traditions and experiences connected to the story.
+5. Social Media platform Instagram for updates, links and to stay connected.
 
 The website’s submission and feedback buttons connect to Google Forms. Submitted responses can be reviewed in Google Sheets and used to select ideas, improve the prototype and plan future collaborations.
 
@@ -58,4 +60,4 @@ Suggested next improvements include adding more Al Dhafra videos and promoting t
 
 ## Prototype status
 
-This is an MVP designed to prove the core journey: **share an idea → create together → discover Al Dhafra**. Future versions can add more stories, locations, workshops, creator profiles, publishing partners and community events.
+This is an MVP designed to prove the core journey: **share an idea → create together → discover Al Dhafra**. We are open to add more stories, locations, workshops, creator profiles, publishing partners and community events.
